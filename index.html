@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ChoiceCue — Interactive Branching Story &amp; Choose Your Path</title>
+    <meta
+      name="description"
+      content="Play free visual choose-your-own-adventure stories online. Pick choices, collect clues, undo steps, and unlock 16 endings locally without AI API calls."
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="canonical" href="https://choicecue.bastelar.com/" />
+    <link rel="alternate" hreflang="en" href="https://choicecue.bastelar.com/" />
+    <link rel="alternate" hreflang="es" href="https://choicecue.bastelar.com/?lang=es" />
+    <link rel="alternate" hreflang="fr" href="https://choicecue.bastelar.com/?lang=fr" />
+    <link rel="alternate" hreflang="de" href="https://choicecue.bastelar.com/?lang=de" />
+    <link rel="alternate" hreflang="pt" href="https://choicecue.bastelar.com/?lang=pt" />
+    <link rel="alternate" hreflang="ar" href="https://choicecue.bastelar.com/?lang=ar" />
+    <link rel="alternate" hreflang="hi" href="https://choicecue.bastelar.com/?lang=hi" />
+    <link rel="alternate" hreflang="ru" href="https://choicecue.bastelar.com/?lang=ru" />
+    <link rel="alternate" hreflang="zh" href="https://choicecue.bastelar.com/?lang=zh" />
+    <link rel="alternate" hreflang="ja" href="https://choicecue.bastelar.com/?lang=ja" />
+    <link rel="alternate" hreflang="x-default" href="https://choicecue.bastelar.com/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="ChoiceCue" />
+    <meta property="og:url" content="https://choicecue.bastelar.com/" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:title" content="ChoiceCue — Visual Interactive Story &amp; Branching Adventure Game" />
+    <meta
+      property="og:description"
+      content="Play free visual choose-your-own-adventure stories online. Pick choices, collect clues, undo steps, and unlock 16 endings locally without AI API calls."
+    />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ChoiceCue — Visual Interactive Story &amp; Branching Adventure Game" />
+    <meta
+      name="twitter:description"
+      content="Play free visual choose-your-own-adventure stories online. Pick choices, collect clues, undo steps, and unlock 16 endings locally without AI API calls."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <script id="choicecue-jsonld" type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebApplication",
+            "name": "ChoiceCue — Visual Interactive Story & Branching Adventure Game",
+            "url": "https://choicecue.bastelar.com/",
+            "applicationCategory": "GameApplication",
+            "operatingSystem": "All",
+            "inLanguage": "en",
+            "description": "Play free visual choose-your-own-adventure branching stories online with dynamic SVG scenes, clue items, undo step, and 16 discoverable endings stored locally.",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            }
+          },
+          {
+            "@type": "HowTo",
+            "name": "How to Play Visual Branching Interactive Stories on ChoiceCue",
+            "step": [
+              {
+                "@type": "HowToStep",
+                "name": "Pick an Adventure",
+                "text": "Choose one of four illustrated branching stories with unique settings and multiple endings."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Select Decisions and Collect Clues",
+                "text": "Read each scene, watch the SVG artwork adapt, and choose between distinct options that grant clues or open hidden branches."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Step Back, Replay, and Save",
+                "text": "Use Step Back to explore alternate forks, unlock all 16 endings, print your story chronicle, or export a local JSON backup."
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Do ChoiceCue interactive stories require an account or AI API key?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. ChoiceCue is 100% client-side and deterministic. All story branches, choices, discovered endings, and notes remain stored locally in your browser without AI API calls."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I undo a decision or replay to find different endings?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Use Step Back at any scene or ending to return to the previous fork, or restart the story while keeping your discovered endings log intact."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-[#F8FAFC] text-slate-900 antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

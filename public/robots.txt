@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://choicecue.bastelar.com/sitemap.xml
